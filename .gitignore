@@ -1,0 +1,12 @@
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Plugins/*/Intermediate/
+Plugins/*/Binaries/
+.vscode/
+*.sln
+*.opensdf
+*.sdf
+*.pdb
+*.cache
